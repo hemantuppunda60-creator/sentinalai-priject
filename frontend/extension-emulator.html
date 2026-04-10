@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SentinelAI Guard Simulator</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@500;700;900&display=swap');
+        
+        body { 
+            background-color: #020617; 
+            background-image: radial-gradient(circle at 50% 0%, rgba(16, 185, 129, 0.15) 0%, transparent 60%);
+            color: #e2e8f0; 
+            font-family: 'Share Tech Mono', monospace; 
+            margin: 0; 
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        
+        .container {
+            background: rgba(15, 23, 42, 0.9);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(16, 185, 129, 0.4);
+            border-radius: 12px;
+            padding: 40px;
+            width: 500px;
+            box-shadow: 0 0 30px rgba(16, 185, 129, 0.2);
+        }
+
+        h1 { 
+            font-family: 'Orbitron', sans-serif; 
+            color: #10b981; 
+            text-align: center; 
+            margin: 0 0 5px 0; 
+            text-transform: uppercase; 
+            text-shadow: 0 0 10px rgba(16,185,129,0.5); 
+            font-size: 28px;
+        }
+        
+        .subtitle {
+            text-align: center; 
+            color: #94a3b8; 
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        .badge { 
+            background: #10b981; 
+            color: #020617; 
+            padding: 3px 8px; 
+            border-radius: 4px; 
+            font-size: 12px; 
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 20px;
+        }
+
+        .form-group {
+            margin-bottom: 15px;
+        }
+
+        label {
+            display: block;
+            margin-bottom: 5px;
+            color: #34d399;
+            font-size: 13px;
+        }
+
+        input, select { 
+            width: 100%; 
+            box-sizing: border-box; 
+            padding: 12px; 
+            background: rgba(2, 6, 23, 0.8); 
+            border: 1px solid rgba(16,185,129,0.3); 
+            color: #e2e8f0; 
+            font-family: 'Share Tech Mono', monospace; 
+            font-size: 14px; 
+            border-radius: 6px; 
+            transition: all 0.3s;
+        }
+
+        input:focus, select:focus { 
+            outline: none; 
+            border-color: #10b981; 
+            box-shadow: 0 0 10px rgba(16,185,129,0.4); 
+        }
+
+        button { 
+            width: 100%; 
+            padding: 15px; 
+            margin-top: 15px;
+            border: 1px solid #10b981; 
+            border-radius: 6px; 
+            background: rgba(16, 185, 129, 0.2); 
+            color: #10b981; 
+            font-family: 'Orbitron', sans-serif; 
+            font-weight: bold; 
+            font-size: 16px;
+            cursor: pointer; 
+            transition: 0.3s; 
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+
+        button:hover { 
+            background: #10b981; 
+            color: #020617;
+            box-shadow: 0 0 20px rgba(16,185,129,0.6); 
+        }
+
+        #status { 
+            text-align: center; 
+            margin-top: 20px; 
+            font-size: 15px; 
+            height: 20px; 
+            color: #94a3b8; 
+            font-family: 'Orbitron', sans-serif;
+        }
+        
+        .split {
+            display: flex;
+            gap: 15px;
+        }
+        .split .form-group {
+            flex: 1;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div style="text-align: center;">
+            <span class="badge">EMULATOR ACTIVE</span>
+        </div>
+        <h1>🛡 SentinelAI</h1>
+        <div class="subtitle">Web-Based Guard Telemetry Injector</div>
+
+        <div class="split">
+            <div class="form-group">
+                <label>Employee Name</label>
+                <input type="text" id="empName" placeholder="e.g. John Doe" value="John Doe">
+            </div>
+            <div class="form-group">
+                <label>Department</label>
+                <input type="text" id="empDept" placeholder="Department" value="Finance">
+            </div>
+        </div>
+
+        <div class="split">
+            <div class="form-group">
+                <label>Activity Type</label>
+                <select id="actType">
+                    <option value="File Upload">File Upload</option>
+                    <option value="File Download">File Download</option>
+                    <option value="Login Attempt">Login Attempt</option>
+                    <option value="Data Entry" selected>Data Entry</option>
+                </select>
+            </div>
+            <div class="form-group">
+                <label>Risk Level</label>
+                <select id="riskLevel" style="color: #ef4444; font-weight: bold;">
+                    <option value="Low" style="color: #10b981">Low Risk</option>
+                    <option value="Medium" style="color: #f59e0b">Medium Risk</option>
+                    <option value="High" style="color: #ef4444" selected>High Risk</option>
+                    <option value="Critical" style="color: #991b1b">Critical Risk</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="form-group" style="background: rgba(16, 185, 129, 0.1); padding: 10px; border-radius: 6px; border: 1px dashed #10b981;">
+            <label style="color: #34d399; font-weight: bold;">Attach Real File for AI Scanning (Optional)</label>
+            <input type="file" id="actualFile" style="background: transparent; border: none; padding: 5px;">
+            <div style="font-size: 11px; color:#94a3b8; margin-top:5px;">If a file is attached, SentinelAI will scan it and automatically override the Risk Level below!</div>
+        </div>
+
+        <div class="form-group">
+            <label>Manual File / Action Name (If no file attached)</label>
+            <input type="text" id="fileName" placeholder="Details" value="Customer_Dump.csv">
+        </div>
+
+        <div class="form-group">
+            <label>Target URL</label>
+            <input type="text" id="urlInput" placeholder="URL" value="http://unauthorized.net">
+        </div>
+
+        <button id="btnCustomSubmit">Inject Network Payload</button>
+        
+        <div id="status">Awaiting transmission...</div>
+    </div>
+
+    <script>
+        const BACKEND_URL = "http://127.0.0.1:8000";
+
+        document.getElementById("btnCustomSubmit").addEventListener("click", async () => {
+            const empName = document.getElementById("empName").value || "Unknown Employee";
+            const empDept = document.getElementById("empDept").value || "General";
+            const actType = document.getElementById("actType").value;
+            let fileName = document.getElementById("fileName").value || "N/A";
+            const urlInput = document.getElementById("urlInput").value || "N/A";
+            let riskLevel = document.getElementById("riskLevel").value;
+
+            const status = document.getElementById("status");
+            const actualFile = document.getElementById("actualFile").files[0];
+
+            try {
+                if (actualFile) {
+                    status.innerText = "Scanning File payload via SentinelAI Engine...";
+                    status.style.color = "#f59e0b";
+                    
+                    fileName = actualFile.name;
+                    
+                    const formData = new FormData();
+                    formData.append("file", actualFile);
+                    
+                    const scanRes = await fetch(`${BACKEND_URL}/api/analyze-file`, {
+                        method: "POST",
+                        body: formData
+                    });
+                    
+                    const scanData = await scanRes.json();
+                    riskLevel = scanData.risk_level || "High";
+                    console.log("Scanner says:", scanData);
+                }
+
+                status.innerText = "Transmitting to SentinelAI API...";
+                status.style.color = "#3b82f6";
+
+                const finalRes = await fetch(`${BACKEND_URL}/api/extension-activity`, {
+                    method: "POST",
+                    headers: { "Content-Type": "application/json" },
+                    body: JSON.stringify({
+                        employee_name: empName,
+                        department: empDept,
+                        activity_type: actType,
+                        file_name: fileName,
+                        url: urlInput,
+                        risk_level: riskLevel,
+                        timestamp: "auto",
+                        user_id: "auto"
+                    })
+                });
+                
+                const data = await finalRes.json();
+                
+                if(data.status === "success") {
+                    status.innerText = `[SUCCESS] Securely Mapped: ${actType} (${riskLevel} Risk)`;
+                    status.style.color = riskLevel === 'Low' ? "#10b981" : (riskLevel === 'Medium' ? "#f59e0b" : "#ef4444");
+                } else {
+                    throw new Error("Bad response");
+                }
+            } catch (err) {
+                status.innerText = "[ERROR] Connection Refused or Payload Dropped.";
+                status.style.color = "#ef4444";
+                console.error(err);
+            }
+        });
+        
+        // Dynamically change color of risk dropdown
+        document.getElementById("riskLevel").addEventListener("change", function() {
+            if(this.value === "High" || this.value === "Critical") {
+                this.style.color = "#ef4444";
+            } else if(this.value === "Medium") {
+                this.style.color = "#f59e0b";
+            } else {
+                this.style.color = "#10b981";
+            }
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,7 @@
+streamlit
+fastapi
+uvicorn
+requests
+pydantic
+python-multipart
+fpdf2

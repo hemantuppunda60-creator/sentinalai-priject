@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>SentinelAI Guard</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@500;700;900&display=swap');
+        body { width: 320px; background-color: #020617; color: #e2e8f0; font-family: 'Share Tech Mono', monospace; padding: 10px; border: 1px solid #10b981; margin: 0; }
+        h2 { font-family: 'Orbitron', sans-serif; color: #10b981; text-align: center; margin: 0 0 10px 0; text-transform: uppercase; text-shadow: 0 0 5px rgba(16,185,129,0.5); }
+        button { width: 100%; padding: 10px; margin-bottom: 8px; border: 1px solid #10b981; border-radius: 4px; background: rgba(15,23,42,0.8); color: #34d399; font-family: 'Orbitron', sans-serif; font-weight: bold; cursor: pointer; transition: 0.2s; }
+        button:hover { background: rgba(16,185,129,0.2); box-shadow: 0 0 10px rgba(16,185,129,0.5); }
+        .danger { border-color: #ef4444; color: #f87171; }
+        .danger:hover { background: rgba(239,68,68,0.2); box-shadow: 0 0 10px rgba(239,68,68,0.5); }
+        #status { text-align: center; margin-top: 10px; font-size: 12px; height: 16px; color: #94a3b8; }
+        .badge { background: #34d399; color: #020617; padding: 2px 6px; border-radius: 4px; font-size: 10px; float: right; margin-top: 2px; }
+        input, select { width: 100%; box-sizing: border-box; padding: 8px; margin-bottom: 6px; background: rgba(15,23,42,0.8); border: 1px solid rgba(16,185,129,0.5); color: #34d399; font-family: 'Share Tech Mono', monospace; font-size: 11px; border-radius: 4px; }
+        input:focus, select:focus { outline: none; border-color: #10b981; box-shadow: 0 0 5px rgba(16,185,129,0.5); }
+    </style>
+</head>
+<body>
+    <h2>🛡 SentinelAI</h2>
+    <div style="font-size: 12px; text-align: center; margin-bottom: 15px;">Guard Engine <span class="badge">ACTIVE</span></div>
+    
+    <div style="margin-bottom: 10px; font-size: 11px; color: #94a3b8; text-align: center;">
+        Simulate Threat Intelligence Triggers
+    </div>
+
+    <!-- Quick Buttons -->
+    <div style="display: flex; gap: 5px; flex-wrap: wrap; margin-bottom: 10px;">
+        <button id="btnUploadOk" style="width: 48%; padding: 6px; font-size: 10px;">Safe Upload</button>
+        <button id="btnUploadBad" style="width: 48%; padding: 6px; font-size: 10px;" class="danger">Bad Download</button>
+    </div>
+
+    <hr style="border: 0.5px solid rgba(16,185,129,0.3); margin-bottom: 10px;">
+
+    <!-- Custom Form Fields -->
+    <div style="margin-bottom: 5px; font-size: 11px; color: #10b981;">Custom Threat Injection</div>
+    <input type="text" id="empName" placeholder="Employee Name (e.g. John Doe)" value="John Doe">
+    <input type="text" id="empDept" placeholder="Department" value="Finance">
+    <select id="actType">
+        <option value="File Upload">File Upload</option>
+        <option value="File Download">File Download</option>
+        <option value="Login Attempt">Login Attempt</option>
+        <option value="Data Entry" selected>Data Entry</option>
+    </select>
+    <input type="text" id="fileName" placeholder="File/Action Details" value="Customer_Dump.csv">
+    <input type="text" id="urlInput" placeholder="Target URL" value="http://unauthorized.net">
+    <select id="riskLevel">
+        <option value="Low">Low Risk</option>
+        <option value="Medium">Medium Risk</option>
+        <option value="High" selected>High Risk</option>
+        <option value="Critical">Critical Risk</option>
+    </select>
+
+    <button id="btnCustomSubmit" style="margin-top: 10px; background: #10b981; color: #020617;">INJECT CUSTOM PAYLOAD</button>
+    
+    <div id="status">Ready...</div>
+    <script src="popup.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "SentinelAI Guard Extension",
+    "version": "2.0",
+    "description": "Auto-monitor downloads, uploads, and data entry, routing threat intelligence to SentinelAI.",
+    "action": {
+        "default_popup": "popup.html",
+        "default_title": "SentinelAI Guard"
+    },
+    "background": {
+        "service_worker": "background.js"
+    },
+    "permissions": ["storage", "downloads"],
+    "host_permissions": ["http://127.0.0.1:8000/*", "http://localhost:8000/*"]
+}

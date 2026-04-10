@@ -1,0 +1,188 @@
+[2026-04-07 17:12:08] Security feature changed: rate_limiting -> True
+[2026-04-07 17:12:10] Security feature changed: account_lock -> True
+[2026-04-07 17:12:11] Security feature changed: mfa_enabled -> True
+[2026-04-07 17:12:12] Security feature changed: strong_pwd -> True
+[2026-04-07 17:12:40] Attack: Brute Force | Result: blocked | Risk: 0%
+[2026-04-07 17:41:41] Security feature changed: rate_limiting -> True
+[2026-04-07 17:41:43] Security feature changed: account_lock -> True
+[2026-04-07 17:41:47] Security feature changed: mfa_enabled -> True
+[2026-04-07 17:41:49] Security feature changed: strong_pwd -> True
+[2026-04-07 17:41:55] Attack: Phishing | Target: company_notice | Level: LOW | Result: blocked | Risk: 0%
+[2026-04-07 17:41:59] Attack: Brute Force | Target: bank_accounts | Level: HIGH | Result: blocked | Risk: 0%
+[2026-04-07 19:55:28] Security feature changed: rate_limiting -> True
+[2026-04-07 19:55:31] Security feature changed: account_lock -> True
+[2026-04-07 19:55:33] Security feature changed: mfa_enabled -> True
+[2026-04-07 19:55:34] Security feature changed: strong_pwd -> True
+[2026-04-07 19:55:45] Attack: Brute Force | Target: server_config | Level: MEDIUM | Result: blocked | Risk: 0%
+[2026-04-07 20:21:15] Security feature changed: rate_limiting -> True
+[2026-04-07 20:21:17] Security feature changed: account_lock -> True
+[2026-04-07 20:21:20] Security feature changed: rate_limiting -> False
+[2026-04-07 20:21:31] Security feature changed: mfa_enabled -> True
+[2026-04-07 20:21:33] Security feature changed: strong_pwd -> True
+[2026-04-07 20:21:37] Security feature changed: rate_limiting -> True
+[2026-04-07 20:21:40] Security feature changed: account_lock -> False
+[2026-04-07 20:21:41] Security feature changed: account_lock -> True
+[2026-04-07 20:21:50] Attack: Phishing | Target: bank_accounts | Level: MEDIUM | Result: blocked | Risk: 0%
+[2026-04-08 06:50:37] User login failed: Hemant
+[2026-04-08 06:54:01] User login success: admin1 (admin)
+[2026-04-08 07:24:02] User login success: admin1 (admin)
+[2026-04-08 07:41:47] User login failed: hemant
+[2026-04-08 07:46:49] User login success: admin1 (admin)
+[2026-04-08 10:41:02] User login success: admin1 (admin)
+[2026-04-08 10:42:06] Data modified by admin1 for record ID 1
+[2026-04-08 10:42:15] Data modified by admin1 for record ID 1
+[2026-04-08 10:42:17] Data modified by admin1 for record ID 1
+[2026-04-08 10:42:20] Data modified by admin1 for record ID 1
+[2026-04-08 10:43:33] Security feature changed: rate_limiting -> True
+[2026-04-08 10:43:34] Security feature changed: account_lock -> True
+[2026-04-08 10:43:36] Security feature changed: mfa_enabled -> True
+[2026-04-08 10:43:36] Security feature changed: strong_pwd -> True
+[2026-04-08 10:43:38] Attack: Phishing | Target: admin_credentials | Level: MEDIUM | Result: blocked | Risk: 0%
+[2026-04-08 11:10:44] User login success: admin1 (admin)
+[2026-04-08 11:29:56] User login success: analyst1 (analyst)
+[2026-04-08 11:30:34] Access request sent by analyst1 for record 1
+[2026-04-08 11:30:54] User login success: admin1 (admin)
+[2026-04-08 11:31:13] Admin approved access for analyst1 to record 1
+[2026-04-08 11:31:40] User login success: analyst1 (analyst)
+[2026-04-08 11:50:09] User login failed: analist1
+[2026-04-08 11:50:58] User login success: analyst1 (analyst)
+[2026-04-08 11:51:22] Access request sent by analyst1 for record 1
+[2026-04-08 11:51:43] User login success: admin1 (admin)
+[2026-04-08 11:52:02] Admin approved access for analyst1 to record 1
+[2026-04-08 11:52:33] User login success: analyst1 (analyst)
+[2026-04-08 11:52:51] Data modified by analyst1 for record ID 1
+[2026-04-08 11:52:55] Data modified by analyst1 for record ID 1
+[2026-04-08 11:52:57] Data modified by analyst1 for record ID 1
+[2026-04-08 15:25:00] File analyzed: achyuth.pdf | Risk: LOW | Score: 0%
+[2026-04-08 15:29:36] File analyzed: New Text Document.txt | Risk: HIGH | Score: 85%
+[2026-04-09 17:54:04] Security feature changed: rate_limiting -> True
+[2026-04-09 17:54:05] Security feature changed: account_lock -> True
+[2026-04-09 17:54:07] Security feature changed: mfa_enabled -> True
+[2026-04-09 17:54:09] Security feature changed: strong_pwd -> True
+[2026-04-09 17:54:13] Security feature changed: rate_limiting -> False
+[2026-04-09 17:54:14] Security feature changed: rate_limiting -> True
+[2026-04-09 17:54:15] Security feature changed: account_lock -> False
+[2026-04-09 17:54:16] Security feature changed: account_lock -> True
+[2026-04-09 17:54:18] Security feature changed: mfa_enabled -> False
+[2026-04-09 17:54:19] Security feature changed: mfa_enabled -> True
+[2026-04-09 17:54:20] Security feature changed: strong_pwd -> False
+[2026-04-09 17:54:21] Security feature changed: strong_pwd -> True
+[2026-04-09 17:54:25] Attack: Brute Force | Target: employee_records | Level: MEDIUM | Result: blocked | Risk: 33%
+[2026-04-09 17:54:27] Attack: Phishing | Target: server_config | Level: MEDIUM | Result: blocked | Risk: 33%
+[2026-04-09 18:57:54] Login success: hr001 (hr)
+[2026-04-09 19:16:00] Password set for user: hr001
+[2026-04-09 19:16:24] Password set for user: it001
+[2026-04-09 19:16:54] Password set for user: admin001
+[2026-04-09 19:17:08] Password set for user: manager001
+[2026-04-09 19:42:51] Login success: hr001 (hr)
+[2026-04-09 19:43:02] Password reset by hr001 for hr001
+[2026-04-09 19:43:37] Password reset by hr001 for manager001
+[2026-04-09 19:44:19] Password reset by hr001 for manager001
+[2026-04-09 19:44:45] Password set for user: manager001
+[2026-04-09 19:48:00] Password set for user: hr001
+[2026-04-09 19:57:22] Login success: hr001 (hr)
+[2026-04-09 20:06:00] Login success: hr001 (hr)
+[2026-04-09 20:14:12] Login success: hr001 (hr)
+[2026-04-09 20:14:48] Login success: hr001 (hr)
+[2026-04-09 21:05:44] Login success: hr001 (hr)
+[2026-04-09 21:47:47] [USER: admin001] accessed [ROLES] - ACTION: Viewed Users List
+[2026-04-09 21:50:53] [USER: hr001] accessed [AUTH] - ACTION: Login Failed (Bad Password)
+[2026-04-09 21:51:51] [USER: hr001] accessed [AUTH] - ACTION: Login Failed (Bad Password)
+[2026-04-09 21:56:21] [USER: hr001] accessed [AUTH] - ACTION: Set Password
+[2026-04-09 21:56:58] [USER: hr001] accessed [AUTH] - ACTION: Login Success
+[2026-04-09 22:02:04] [USER: hr001] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 06:31:23] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 06:33:22] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 06:51:56] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 07:07:57] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 07:25:51] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 07:42:00] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 07:56:35] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: New Text Document.txt risk=LOW
+[2026-04-10 07:57:29] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: New Text Document.txt risk=LOW
+[2026-04-10 07:57:48] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: New Text Document.txt risk=LOW
+[2026-04-10 07:58:09] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 07:59:42] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Phishing
+[2026-04-10 07:59:47] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Phishing
+[2026-04-10 08:15:10] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: New Text Document.txt risk=LOW
+[2026-04-10 08:15:22] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 08:16:38] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Phishing
+[2026-04-10 08:21:01] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_1.pdf risk=LOW
+[2026-04-10 08:31:15] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: New Text Document.txt risk=LOW
+[2026-04-10 08:31:17] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: New Text Document.txt risk=LOW
+[2026-04-10 08:31:42] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 08:32:16] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: New Text Document.txt risk=LOW
+[2026-04-10 08:32:48] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Malware
+[2026-04-10 08:32:56] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Unauthorized Login
+[2026-04-10 08:33:02] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Unauthorized Login
+[2026-04-10 08:33:09] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Unauthorized Login
+[2026-04-10 08:33:17] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Insider Threat
+[2026-04-10 08:34:00] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_4.pdf risk=LOW
+[2026-04-10 08:40:35] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: New Text Document.txt risk=LOW
+[2026-04-10 08:40:39] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 08:40:53] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_5.pdf risk=LOW
+[2026-04-10 08:41:26] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_1 (1).pdf risk=LOW
+[2026-04-10 08:41:42] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_1 (2).pdf risk=LOW
+[2026-04-10 08:41:57] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_5 (1).pdf risk=LOW
+[2026-04-10 08:45:48] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 08:46:16] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_5 (2).pdf risk=LOW
+[2026-04-10 08:49:20] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 08:49:25] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_5 (3).pdf risk=LOW
+[2026-04-10 09:01:10] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Data Exfiltration
+[2026-04-10 09:01:17] [USER: admin] accessed [AGENTS] - ACTION: Triggered Simulation: Phishing
+[2026-04-10 09:04:41] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:06:45] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:07:36] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: New Text Document.txt risk=LOW
+[2026-04-10 09:07:57] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:08:03] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_6.pdf risk=LOW
+[2026-04-10 09:15:31] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:15:44] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:21:14] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:21:35] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:26:02] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:28:42] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:35:38] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:35:56] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:36:06] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:37:37] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_8.pdf risk=LOW
+[2026-04-10 09:38:38] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:38:48] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:38:51] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_9.pdf risk=LOW
+[2026-04-10 09:39:32] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:39:34] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_10.pdf risk=LOW
+[2026-04-10 09:39:38] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:39:44] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:39:52] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_11.pdf risk=LOW
+[2026-04-10 09:39:52] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_12.pdf risk=LOW
+[2026-04-10 09:40:04] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:40:04] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_13.pdf risk=LOW
+[2026-04-10 09:42:34] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:42:37] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:42:42] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:42:44] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_15.pdf risk=LOW
+[2026-04-10 09:44:53] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 09:44:57] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 09:45:00] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_16.pdf risk=LOW
+[2026-04-10 09:50:17] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Auto-Isolate Endpoint
+[2026-04-10 09:50:23] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Block IP Range
+[2026-04-10 09:50:27] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Force Multi-Factor Auth
+[2026-04-10 09:50:33] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Lock User Accounts
+[2026-04-10 09:50:40] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Deploy Honeytoken
+[2026-04-10 09:50:49] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Sanitize Network
+[2026-04-10 10:05:40] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 10:06:27] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Auto-Isolate Endpoint
+[2026-04-10 10:06:28] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Auto-Isolate Endpoint
+[2026-04-10 10:06:33] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Auto-Isolate Endpoint
+[2026-04-10 10:06:36] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Auto-Isolate Endpoint
+[2026-04-10 10:06:39] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Lock User Accounts
+[2026-04-10 10:06:46] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Sanitize Network
+[2026-04-10 10:06:53] [USER: admin] accessed [AGENTS] - ACTION: Triggered Defense: Force Multi-Factor Auth
+[2026-04-10 10:21:47] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 10:50:00] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 12:41:55] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 12:43:07] [USER: admin] accessed [AUTH] - ACTION: Login Success
+[2026-04-10 12:54:24] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: achyuth.pdf risk=LOW
+[2026-04-10 12:54:24] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_17.pdf risk=LOW
+[2026-04-10 13:06:34] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: mohan1.pdf risk=LOW
+[2026-04-10 13:06:36] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_18.pdf risk=LOW
+[2026-04-10 13:17:06] [USER: SCANNER] accessed [SCANNER] - ACTION: File analyzed: mohan1.pdf risk=LOW
+[2026-04-10 13:17:16] [USER: SCANNER] accessed [SCANNER] - ACTION: Download analyzed: C:\Users\heman\Downloads\SentinelAI_Threat_Report_19.pdf risk=LOW
